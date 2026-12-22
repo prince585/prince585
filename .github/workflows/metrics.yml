@@ -1,0 +1,43 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Isometric contribution calendar
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: prince585
+          repo: prince585
+          filename: assets/metrics-isocalendar.svg
+          template: classic
+          base: ""
+          config_timezone: Asia/Kolkata
+          config_display: large
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+
+      - name: Languages summary
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: prince585
+          repo: prince585
+          filename: assets/metrics-languages.svg
+          template: classic
+          base: ""
+          config_timezone: Asia/Kolkata
+          config_display: large
+          plugin_languages: yes
+          plugin_languages_limit: 5
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: no
