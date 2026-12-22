@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=prince585&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=prince585&mode=dark&v=2026-11-11" width="100%" alt="Prince Verma's pixel studio" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Prince Verma — final-year CSE student learning Java and Spring Boot" />
 </picture>
 
 <p align="center">
@@ -16,12 +16,12 @@
 Final-year CSE undergrad learning backend development with **Java**, **Spring Boot**, and **SQL/MongoDB**. Mostly building small things to understand how stuff works under the hood, and contributing fixes to open-source repos when I can.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=prince585&title=%3E+Projects&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-header?username=prince585&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-header-light.svg" />
+  <img src="./assets/projects-header-dark.svg" width="100%" alt="Projects" />
 </picture>
 
-<a href="https://github.com/prince585/Rent-A-Wheel"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=0&r=Rent-A-Wheel&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=0&r=Rent-A-Wheel&mode=dark&v=2026-11-11" width="49%" alt="Rent-A-Wheel: Vehicle rental platform with time-based billing using Spring Boot, MongoDB, and REST APIs." /></picture></a> <a href="https://github.com/prince585/MinorProject-II"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=1&r=MinorProject-II&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=1&r=MinorProject-II&mode=dark&v=2026-11-11" width="49%" alt="MinorProject-II: Smart municipality waste management and vehicle tracking platform." /></picture></a>
-<a href="https://github.com/prince585/design-sense"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=2&r=design-sense&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=2&r=design-sense&mode=dark&v=2026-11-11" width="49%" alt="design-sense: Lightweight agent skill for art-directed web design." /></picture></a> <a href="https://github.com/prince585/startpage"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=3&r=startpage&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=prince585&i=3&r=startpage&mode=dark&v=2026-11-11" width="49%" alt="startpage: Minimalist keyboard-driven browser start page with Tokyo Night palette." /></picture></a>
+<a href="https://github.com/prince585/Rent-A-Wheel"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-0-light.svg" /><img src="./assets/card-0-dark.svg" width="49%" alt="Rent-A-Wheel" /></picture></a> <a href="https://github.com/prince585/MinorProject-II"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-1-light.svg" /><img src="./assets/card-1-dark.svg" width="49%" alt="MinorProject-II" /></picture></a>
+<a href="https://github.com/prince585/design-sense"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-2-light.svg" /><img src="./assets/card-2-dark.svg" width="49%" alt="design-sense" /></picture></a> <a href="https://github.com/prince585/startpage"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-3-light.svg" /><img src="./assets/card-3-dark.svg" width="49%" alt="startpage" /></picture></a>
 
 ---
 

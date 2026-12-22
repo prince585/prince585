@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 44" width="860" height="44" role="img" aria-label="Projects">
+  <style>.mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }</style>
+  <rect x="0.5" y="0.5" width="859" height="43" rx="6" fill="#11161d" stroke="#30363d" stroke-width="1"/>
+  <rect x="14" y="17" width="10" height="10" fill="#d97736" shape-rendering="crispEdges"/>
+  <text class="mono" x="34" y="27" font-size="14" font-weight="700" fill="#f0f6fc">&gt; Projects</text>
+  <line x1="160" y1="22" x2="840" y2="22" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>
