@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="./banner.svg" alt="Prince Verma" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=prince585&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=prince585&mode=dark&v=2026-11-11" width="100%" alt="Prince Verma's pixel studio" />
+</picture>
 
 <p align="center">
   <a href="https://bytheprince.me">portfolio</a> ·
