@@ -25,6 +25,15 @@ Final-year CSE undergrad learning backend development with **Java**, **Spring Bo
 
 ---
 
+<details open>
+<summary><strong>activity</strong> — isometric calendar</summary>
+
+<p align="center">
+  <img src="./assets/metrics-isocalendar.svg" alt="Isometric contribution calendar" />
+</p>
+
+</details>
+
 <details>
 <summary><strong>open source</strong> — 3 merged PRs</summary>
 
